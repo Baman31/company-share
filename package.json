@@ -1,14 +1,16 @@
 {
-  "name": "react-javascript",
+  "name": "companyhub",
   "version": "1.0.0",
   "type": "module",
-  "description": "React TypeScript on Replit, using Vite bundler",
+  "description": "City-wise Company Discovery Platform",
   "scripts": {
     "dev": "vite",
+    "server": "node server/index.js",
+    "start": "node server/index.js & vite",
     "build": "vite build",
     "preview": "vite preview"
   },
-  "keywords": [],
+  "keywords": ["companies", "jobs", "careers", "search"],
   "author": "",
   "license": "ISC",
   "devDependencies": {
@@ -19,5 +21,17 @@
     "react-dom": "^18.2.0",
     "typescript": "^5.2.2",
     "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.11",
+    "autoprefixer": "^10.4.22",
+    "clsx": "^2.1.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.555.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17",
+    "wouter": "^3.8.0"
   }
 }
