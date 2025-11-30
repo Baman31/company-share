@@ -279,13 +279,11 @@ function CitiesSection({ cities = [], isLoading }) {
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.05 }}
               >
-                <Link href={`/search?city=${city}`}>
-                  <a className="block p-6 bg-gradient-to-br from-gray-50 to-white rounded-xl border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all text-center group">
-                    <span className="text-3xl mb-2 block">{cityIcons[city] || '🏙️'}</span>
-                    <span className="font-medium text-gray-900 group-hover:text-primary-600 transition-colors">
-                      {city}
-                    </span>
-                  </a>
+                <Link href={`/search?city=${city}`} className="block p-6 bg-gradient-to-br from-gray-50 to-white rounded-xl border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all text-center group">
+                  <span className="text-3xl mb-2 block">{cityIcons[city] || '🏙️'}</span>
+                  <span className="font-medium text-gray-900 group-hover:text-primary-600 transition-colors">
+                    {city}
+                  </span>
                 </Link>
               </motion.div>
             ))}
@@ -354,13 +352,11 @@ function DomainsSection({ domains = [], isLoading }) {
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.03 }}
               >
-                <Link href={`/search?domain=${domain}`}>
-                  <a className="inline-flex items-center gap-2 px-5 py-2.5 bg-white rounded-full border border-gray-200 hover:border-primary-300 hover:bg-primary-50 hover:shadow-md transition-all group">
-                    <span>{domainIcons[domain] || '💼'}</span>
-                    <span className="font-medium text-gray-700 group-hover:text-primary-700">
-                      {domain}
-                    </span>
-                  </a>
+                <Link href={`/search?domain=${domain}`} className="inline-flex items-center gap-2 px-5 py-2.5 bg-white rounded-full border border-gray-200 hover:border-primary-300 hover:bg-primary-50 hover:shadow-md transition-all group">
+                  <span>{domainIcons[domain] || '💼'}</span>
+                  <span className="font-medium text-gray-700 group-hover:text-primary-700">
+                    {domain}
+                  </span>
                 </Link>
               </motion.div>
             ))}

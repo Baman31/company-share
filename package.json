@@ -10,7 +10,12 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "keywords": ["companies", "jobs", "careers", "search"],
+  "keywords": [
+    "companies",
+    "jobs",
+    "careers",
+    "search"
+  ],
   "author": "",
   "license": "ISC",
   "devDependencies": {
@@ -23,6 +28,7 @@
     "vite": "^5.0.0"
   },
   "dependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
     "@tanstack/react-query": "^5.90.11",
     "autoprefixer": "^10.4.22",
     "clsx": "^2.1.1",
